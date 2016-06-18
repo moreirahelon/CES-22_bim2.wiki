@@ -5,3 +5,4 @@ comparava com resultado, previamente conhecido, e verificava se aparecia as linh
 
 Segue o link do vídeo do exercício:
 
+https://drive.google.com/file/d/0B4sv8yZW6mEVYmE3RlcyUldDdVk/view?usp=sharing
